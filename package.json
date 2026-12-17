@@ -1,0 +1,45 @@
+{
+  "name": "bleedproof-atlas",
+  "version": "1.0.0",
+  "description": "Verify texture atlases/sprite sheets for bleeding, padding, power-of-two and mip safety in CI. TexturePacker/Phaser/Pixi/Aseprite JSON. Zero dependencies.",
+  "license": "MIT",
+  "author": "Mohammed Alshehri (6afe)",
+  "type": "commonjs",
+  "main": "src/index.cjs",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "bin": {
+    "bleedproof-atlas": "bin/cli.cjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "texture-atlas",
+    "sprite-sheet",
+    "bleeding",
+    "mipmap",
+    "texturepacker",
+    "phaser",
+    "pixijs",
+    "game-dev",
+    "ci"
+  ],
+  "sideEffects": false
+}

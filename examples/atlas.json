@@ -1,0 +1,8 @@
+{
+  "frames": {
+    "hero_01.png": { "frame": { "x": 4, "y": 4, "w": 76, "h": 200 }, "rotated": false, "trimmed": false, "sourceSize": { "w": 76, "h": 200 } },
+    "hero_02.png": { "frame": { "x": 84, "y": 4, "w": 76, "h": 200 }, "rotated": false, "trimmed": false, "sourceSize": { "w": 76, "h": 200 } },
+    "hero_03.png": { "frame": { "x": 164, "y": 4, "w": 76, "h": 200 }, "rotated": false, "trimmed": false, "sourceSize": { "w": 76, "h": 200 } }
+  },
+  "meta": { "image": "atlas.png", "size": { "w": 256, "h": 256 }, "format": "RGBA8888" }
+}
